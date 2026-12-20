@@ -19,7 +19,7 @@
 ### 🧑‍💻 About me
 
 - 🔌 **Embedded Systems & IoT Engineer** at **Kaumodaki NexusGrid**: ESP32 / ESP32-CAM devices, sensor networks, gas and air-quality analog front-ends (KiCad), 4G LTE + GPS trackers, BLE load cells and health-monitoring hardware
-- 🎓 B.Tech ECE at Dr. Lankapalli Bullayya College of Engineering (2027), after a Diploma in ECE (82%) and a **6-month industrial training at CEMS** with 50+ embedded and IoT prototypes
+- 🎓 B.Tech ECE at Dr. Lankapalli Bullayya College of Engineering (2027), after a Diploma in ECE (81.49%) and a **6-month industrial training at CEMS** with 50+ embedded and IoT prototypes
 - 🧠 I like owning the whole stack: **datasheet → registers → drivers → RTOS tasks → protocols → dashboard → silicon**
 - 🧪 Engineering bar: deterministic timing, tested pure logic, sanitizer-clean C, reproducible builds and signoff-clean layouts
 - 🎯 Open to **embedded firmware, RTOS, IoT and VLSI / physical-design** roles
